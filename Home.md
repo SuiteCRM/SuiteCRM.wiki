@@ -8,7 +8,7 @@ This Wiki is aimed at developers and users to know how to contribute to the Suit
 
 ### Contributing to the SuiteCRM Project
 
-This will detail how to raise a bug, format acceptable commit messages and what branches to submit your git pull requests to.
+This section details how to raise a bug, format acceptable commit messages and what branches to submit your git pull requests to.
 
 [How to Contribute](http://suitecrm.com/wiki/index.php/Contributing_to_SuiteCRM)
 
