@@ -12,7 +12,7 @@ This section details how to raise a bug, format acceptable commit messages and w
 
 [How to Contribute](http://suitecrm.com/wiki/index.php/Contributing_to_SuiteCRM)
 
-#### Security ####
+### Security ###
 
 We take Security seriously here at SuiteCRM so if you have discovered a security risk report it by
 emailing security@salesagility.com. This will be delivered to the product team who handle security issues.
