@@ -12,6 +12,16 @@ This section details how to raise a bug, format acceptable commit messages and w
 
 [How to Contribute](http://suitecrm.com/wiki/index.php/Contributing_to_SuiteCRM)
 
+#### Security ####
+
+We take Security seriously here at SuiteCRM so if you have discovered a security risk report it by
+emailing security@salesagility.com. This will be delivered to the product team who handle security issues.
+Please don't disclose security bugs publicly until they have been handled by the security team.
+
+Your email will be acknowledged within 24 hours, and you’ll receive a more
+detailed response to your email within 72 hours indicating the next steps in
+handling your report.
+
 ### Coding Standards
 
 This section details our coding guidelines that we recommend contributors conform when supplying bug fixes and new features to the project.
