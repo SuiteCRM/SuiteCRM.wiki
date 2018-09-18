@@ -10,7 +10,7 @@ This wiki is aimed at developers and users who wish to contribute to the SuiteCR
 
 This section details how to raise a bug, format acceptable commit messages and what branches to submit your git pull requests to.
 
-[How to Contribute](http://suitecrm.com/wiki/index.php/Contributing_to_SuiteCRM)
+[How to Contribute](https://docs.suitecrm.com/community/)
 
 ### Security ###
 
@@ -25,14 +25,14 @@ detailed response to your email within 72 hours during the business week (Mon - 
 
 See our [Code of Conduct][code_of_conduct] on our Wiki.
 
-[code_of_conduct]: https://suitecrm.com/wiki/index.php/Contributing_to_SuiteCRM#Code_of_Conduct
+[code_of_conduct]: https://docs.suitecrm.com/community/code-of-conduct/
 
 
 ### Coding Standards ###
 
 This section details our coding guidelines that we recommend contributors conform when supplying bug fixes and new features to the project.
 
-[Coding Standards](http://suitecrm.com/wiki/index.php/Coding_Standards)
+[Coding Standards](https://docs.suitecrm.com/community/contributing-code/coding-standards/)
 
 
 
