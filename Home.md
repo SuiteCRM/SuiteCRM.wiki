@@ -23,7 +23,7 @@ detailed response to your email within 72 hours during the business week (Mon - 
 
 ### Code of Conduct ###
 
-See our [Code of Conduct][code_of_conduct] on our Wiki.
+See our [Code of Conduct][code_of_conduct] on our documentation site!
 
 [code_of_conduct]: https://docs.suitecrm.com/community/code-of-conduct/
 
